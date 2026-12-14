@@ -5,7 +5,7 @@
     "owner": "bahsons-team",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/alada-logo.png",
+    "icon": "./assets/images/alada-adaptive-icon.png",
     "scheme": "aladamobile",
     "userInterfaceStyle": "light",
     "ios": {
@@ -20,8 +20,8 @@
       "package": "tm.alada.mobile",
       "versionCode": 2,
       "adaptiveIcon": {
-        "backgroundColor": "#F4F7FC",
-        "foregroundImage": "./assets/images/alada-logo.png"
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/images/alada-adaptive-icon.png"
       },
       "permissions": [
         "POST_NOTIFICATIONS",
