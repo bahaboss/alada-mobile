@@ -6,7 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/images/alada-logo.png",
     "scheme": "aladamobile",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "tm.alada.mobile",
