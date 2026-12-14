@@ -1,7 +1,8 @@
 {
   "expo": {
     "name": "ALADA",
-    "slug": "alada-mobile",
+    "slug": "baha",
+    "owner": "bahsons-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/alada-logo.png",
