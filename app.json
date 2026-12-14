@@ -70,7 +70,7 @@
         {
           "android": {
             "minSdkVersion": 29,
-            "compileSdkVersion": 36,
+            "compileSdkVersion": 37,
             "targetSdkVersion": 35,
             "usesCleartextTraffic": true,
             "useLegacyPackaging": true
