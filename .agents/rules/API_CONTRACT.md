@@ -154,9 +154,27 @@
       "referenceLocation": { "lat": 37.95, "lng": 58.38, "region": "ASHGABAT", "regionLabelTk": "Aşgabat şäheri" },
       "nearestPharmacies24x7": [{ "id", "name", "region", "regionLabelTk", "address", "phone", "is24x7", "gpsLat", "gpsLng", "distanceKm", "availableMedicines" }],
       "nearestHospitals": [{ "id", "name", "region", "regionLabelTk", "address", "phone", "is24x7", "gpsLat", "gpsLng", "distanceKm", "departments" }],
+      "herbalGuidance": {
+        "aiMode": "LLM_RAG" | "LOCAL_RAG",
+        "summaryTk": "...",
+        "recommendations": [{ "id", "plantNameTk", "plantNameLatin", "sourceBook", "volume", "pageRef", "content", "contraindications" }]
+      },
       "disclaimer": "Bu ulgam lukmançylyk kararlaryna goldaw beriji synag prototipidir; hakyky lukmanyň we kliniki barlagyň ornuny tutmaýar."
     }
     ```
+
+---
+
+### 3.4b Lifestyle Profile & AI Fit / Preventive Calendar Organizer (`/api/wellness`, JWT required)
+- **`GET /api/wellness/lifestyle`** & **`PUT /api/wellness/lifestyle`**
+  - Body/Data: `{ workplace?, workType, sleepHours, bedtime, wakeTime, dietType, mealsPerDay, waterLiters, heightCm?, weightKg?, activityLevel, fitnessGoal, dietNotes? }`
+  - Response `data`: `{ lifestyle, bmi, bmiCategoryTk }`
+- **`GET /api/wellness/calendar`**
+  - Response `data`: `{ events, latestVitals, safetyAdaptation: { highBpCaution, highHrCaution, watchGuidanceTk } }`
+- **`POST /api/wellness/calendar/generate-ai-plan`**
+  - Generates personalized daily Fit events (`WORKOUT`, `NUTRITION`, `WATER`, `SLEEP`) + preventive checkups (`CHECKUP_MONTHLY`, `CHECKUP_YEARLY`) adapted to Watch BP/HR telemetry.
+- **`POST /api/wellness/calendar`** & **`PATCH /api/wellness/calendar/:id`**
+  - Create custom event or toggle `isCompleted`.
 
 ---
 

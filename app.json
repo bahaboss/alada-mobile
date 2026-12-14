@@ -1,37 +1,77 @@
 {
   "expo": {
-    "name": "alada-mobile",
+    "name": "ALADA",
     "slug": "alada-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/alada-logo.png",
     "scheme": "aladamobile",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "tm.alada.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ALADA gyssagly SOS we ýakyn 24/7 hassahanalary tapmak üçin GPS ýerleşişiňizi ulanýar.",
+        "NSLocalNetworkUsageDescription": "ALADA ýerli Wi-Fi serwerine we Alada Watch sagadyna birikmek üçin ýerli ulgamy ulanýar."
+      }
     },
     "android": {
+      "package": "tm.alada.mobile",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "backgroundColor": "#F4F7FC",
+        "foregroundImage": "./assets/images/alada-logo.png"
       },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "SEND_SMS",
+        "CALL_PHONE",
+        "VIBRATE"
+      ],
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "bundler": "metro",
       "output": "server",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/alada-logo.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
+          "image": "./assets/images/alada-logo.png",
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "backgroundColor": "#F4F7FC"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "ALADA tiz kömek çagyryşy we ýakyn dermanhanalar üçin ýerleşişiňizi ulanýar."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/alada-logo.png",
+          "color": "#0062CC"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ALADA profil we arka fon suratyny saýlamak üçin galereýaňyza girýär."
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
         }
       ]
     ],

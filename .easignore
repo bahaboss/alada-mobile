@@ -1,0 +1,7 @@
+# Let EAS Cloud run clean Linux prebuild from app.json
+android/
+ios/
+build-apk.ps1
+*.apk
+node_modules/
+.expo/
